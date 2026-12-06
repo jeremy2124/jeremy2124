@@ -1,6 +1,5 @@
-## Hi, I'm Yevhenii 👋
-
-Self-taught Python developer from the Tübingen area (Germany), interested in software development **and** the systems and hardware side of IT. I am looking for an **Ausbildung als Fachinformatiker** starting in 2027.
+## Hi, I'm Yevhenii Murshudov
+self-taught Python developer from the Tübingen area (Germany), interested in software development **and** the systems and hardware side of IT. I am looking for an **Ausbildung** starting in 2027.
 
 **Tech:** Python · Flask · Django · JavaScript · SQL · Git/GitHub · Selenium · REST APIs · pandas · Plotly · seaborn
 **Hobby:** Raspberry Pi and electronics (SunFounder DaVinci Kit, SSH)
@@ -22,4 +21,4 @@ Self-taught Python developer from the Tübingen area (Germany), interested in so
 
 ### Über mich (Deutsch)
 
-Ich lerne Programmieren selbstständig (Python, Flask, SQL, Git) und interessiere mich auch für Hardware und Netzwerke. Ab 2027 möchte ich eine Ausbildung zum Fachinformatiker machen.
+Ich lerne Programmieren selbstständig (Python, Flask, SQL, Git, JavaScript, Raspberry Pi, Sunfounder Kit) und interessiere mich auch für Hardware und Netzwerke. Ab 2027 möchte ich eine Ausbildung zum Fachinformatiker machen.
